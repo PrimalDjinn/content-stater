@@ -1,5 +1,6 @@
 <template>
   <div class="alert" :style="{ 'border-color': color }">
+     <UButton>Button</UButton>
     <slot></slot>
   </div>
 </template>

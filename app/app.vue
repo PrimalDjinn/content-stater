@@ -1,4 +1,7 @@
 <template>
-  <NuxtRouteAnnouncer />
-  <NuxtPage />
+  <UApp>
+    <NuxtRouteAnnouncer />
+    <NuxtLoadingIndicator class="h-2" />
+    <NuxtPage />
+  </UApp>
 </template>
